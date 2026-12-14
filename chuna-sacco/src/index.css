@@ -1,0 +1,45 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+        .slider::-webkit-slider-thumb {
+          appearance: none;
+          height: 20px;
+          width: 20px;
+          border-radius: 50%;
+          background: linear-gradient(45deg, #10b981, #059669);
+          cursor: pointer;
+          box-shadow: 0 4px 8px rgba(16, 185, 129, 0.3);
+        }
+        
+        .slider::-moz-range-thumb {
+          height: 20px;
+          width: 20px;
+          border-radius: 50%;
+          background: linear-gradient(45deg, #10b981, #059669);
+          cursor: pointer;
+          border: none;
+          box-shadow: 0 4px 8px rgba(16, 185, 129, 0.3);
+        }
+
+        @layer base {
+        body {
+          @apply bg-gray-50 text-gray-900;
+        }
+      }
+
+      @layer components {
+        .btn-primary {
+          @apply bg-primary-600 text-white px-4 py-2 rounded-lg hover:bg-primary-700 transition-colors;
+        }
+        
+        .btn-secondary {
+          @apply bg-gray-200 text-gray-800 px-4 py-2 rounded-lg hover:bg-gray-300 transition-colors;
+        }
+        
+        .card {
+          @apply bg-white rounded-lg shadow-sm border border-gray-200 p-6;
+        }
+      }
